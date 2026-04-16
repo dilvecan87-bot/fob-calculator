@@ -1,0 +1,22 @@
+
+# Autopus-ADK generated files
+.DS_Store
+node_modules/
+.claude/
+CLAUDE.md
+autopus.yaml
+ARCHITECTURE.md
+.claude/rules/autopus/
+.claude/skills/autopus/
+.claude/commands/auto.md
+.claude/agents/autopus/
+.claude/hooks/autopus/
+.claude/settings.json
+.claude/statusline.sh
+.codex/skills/
+.gemini/skills/autopus/
+.opencode/
+.agents/skills/
+.agents/plugins/
+.autopus/
+.mcp.json
